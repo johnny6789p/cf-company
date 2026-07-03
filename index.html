@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title id="pageTitle">Light Image Branding Services | Brand Strategy &amp; Identity Design</title>
 <meta id="pageDesc" name="description" content="Light Image Branding Services FZE — brand strategy, visual identity, naming, communication and rebranding for startups, growing companies and enterprises.">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Light Image Branding Services | Brand Strategy &amp; Identity Design">
+<meta property="og:description" content="Brand strategy, visual identity, naming, communication and rebranding for startups, growing companies and enterprises.">
+<meta property="og:image" content="assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root{
     --gold:#c9a227;
@@ -145,6 +152,20 @@
   .service-card h3{margin-bottom:12px;}
   .service-card p{font-size:14px;}
 
+  /* portfolio */
+  .portfolio{background:var(--white);border-bottom:1px solid var(--line);}
+  .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .portfolio-card{border:1px solid var(--line);overflow:hidden;background:var(--white);transition:transform .2s,box-shadow .2s;}
+  .portfolio-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(11,11,12,.12);}
+  .portfolio-visual{
+    height:200px;position:relative;display:flex;align-items:center;justify-content:center;
+    background:var(--black);padding:24px;
+  }
+  .portfolio-visual svg{width:100%;height:100%;max-width:200px;}
+  .portfolio-body{padding:22px 24px;}
+  .portfolio-body h3{margin-bottom:8px;}
+  .portfolio-body p{font-size:14px;}
+
   /* process */
   .process{background:var(--black);color:var(--white);}
   .process .section-head p{color:#b9b7ac;}
@@ -227,6 +248,7 @@
       <ul>
         <li><a href="#about" data-i18n="nav.about">About</a></li>
         <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#portfolio" data-i18n="nav.portfolio">Work</a></li>
         <li><a href="#process" data-i18n="nav.process">Process</a></li>
         <li><a href="#clients" data-i18n="nav.clients">Clients</a></li>
         <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
@@ -323,6 +345,60 @@
   </div>
 </section>
 
+<section class="portfolio" id="portfolio">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" data-i18n="portfolio.eyebrow">Selected work</div>
+      <h2 data-i18n="portfolio.title">A sample of how the system comes together</h2>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-card">
+        <div class="portfolio-visual">
+          <svg viewBox="0 0 160 100">
+            <rect x="0" y="0" width="36" height="100" fill="#c9a227"/>
+            <rect x="42" y="0" width="36" height="100" fill="#e6c65c"/>
+            <rect x="84" y="0" width="76" height="100" fill="#f4f2ea"/>
+            <text x="104" y="68" font-family="Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="700" fill="#0b0b0c">Aa</text>
+          </svg>
+        </div>
+        <div class="portfolio-body">
+          <h3 data-i18n="portfolio1.title">Identity system</h3>
+          <p data-i18n="portfolio1.desc">Logo, color palette, typography and a guideline book built to scale across every touchpoint.</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-visual">
+          <svg viewBox="0 0 120 130">
+            <polygon points="60,4 112,32 60,60 8,32" fill="#e6c65c"/>
+            <polygon points="8,32 60,60 60,122 8,94" fill="#c9a227"/>
+            <polygon points="112,32 60,60 60,122 112,94" fill="#8a6f1c"/>
+            <circle cx="60" cy="34" r="7" fill="#0b0b0c" opacity=".25"/>
+          </svg>
+        </div>
+        <div class="portfolio-body">
+          <h3 data-i18n="portfolio2.title">Packaging concept</h3>
+          <p data-i18n="portfolio2.desc">Structural and print design that carries the identity from screen to shelf.</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-visual">
+          <svg viewBox="0 0 200 120">
+            <rect x="6" y="6" width="188" height="108" rx="10" fill="#161616" stroke="#c9a227" stroke-width="1.5"/>
+            <rect x="26" y="32" width="130" height="11" rx="5.5" fill="#ffffff"/>
+            <rect x="26" y="52" width="90" height="11" rx="5.5" fill="#c9a227"/>
+            <circle cx="168" cy="88" r="14" fill="none" stroke="#c9a227" stroke-width="2"/>
+            <path d="M162 88l4 4 8-9" fill="none" stroke="#c9a227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="portfolio-body">
+          <h3 data-i18n="portfolio3.title">Campaign &amp; voice</h3>
+          <p data-i18n="portfolio3.desc">Messaging, tone of voice and creative territory carried through a launch campaign.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="process" id="process">
   <div class="wrap">
     <div class="section-head">
@@ -401,18 +477,20 @@
       <div class="info-row"><div class="k" data-i18n="contact.label.phone">Phone</div><div class="v">+971 4 000 0000</div></div>
       <div class="info-row"><div class="k" data-i18n="contact.label.location">Location</div><div class="v" data-i18n="contact.location.value">United Arab Emirates &mdash; Free Zone Establishment</div></div>
     </div>
-    <form onsubmit="return false;">
+    <form action="https://formsubmit.co/hello@lightimagebranding.com" method="POST">
+      <input type="hidden" name="_subject" value="New enquiry — Light Image website">
+      <input type="hidden" name="_template" value="table">
       <div class="field">
         <label for="name" data-i18n="form.name">Name</label>
-        <input id="name" type="text" data-i18n-placeholder="form.namePlaceholder" placeholder="Your name">
+        <input id="name" name="name" type="text" required data-i18n-placeholder="form.namePlaceholder" placeholder="Your name">
       </div>
       <div class="field">
         <label for="email" data-i18n="form.email">Email</label>
-        <input id="email" type="email" data-i18n-placeholder="form.emailPlaceholder" placeholder="name@company.com">
+        <input id="email" name="email" type="email" required data-i18n-placeholder="form.emailPlaceholder" placeholder="name@company.com">
       </div>
       <div class="field">
         <label for="msg" data-i18n="form.brief">Project brief</label>
-        <textarea id="msg" data-i18n-placeholder="form.briefPlaceholder" placeholder="Tell us about your brand and what you need"></textarea>
+        <textarea id="msg" name="message" required data-i18n-placeholder="form.briefPlaceholder" placeholder="Tell us about your brand and what you need"></textarea>
       </div>
       <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;" data-i18n="form.submit">Send message</button>
     </form>
@@ -471,6 +549,11 @@
       "service4.title":"Brand communication","service4.desc":"Advertising concepts, campaign planning, social content and PR that put the brand in front of the right people.",
       "service5.title":"Rebranding","service5.desc":"Repositioning and refreshing established brands through transformation, mergers or simply outgrowing the old look.",
       "service6.title":"Brand management","service6.desc":"Usage guidelines, cross-channel consistency, brand asset audits and experience design for stores and sites.",
+      "nav.portfolio":"Work",
+      "portfolio.eyebrow":"Selected work","portfolio.title":"A sample of how the system comes together",
+      "portfolio1.title":"Identity system","portfolio1.desc":"Logo, color palette, typography and a guideline book built to scale across every touchpoint.",
+      "portfolio2.title":"Packaging concept","portfolio2.desc":"Structural and print design that carries the identity from screen to shelf.",
+      "portfolio3.title":"Campaign & voice","portfolio3.desc":"Messaging, tone of voice and creative territory carried through a launch campaign.",
       "process.eyebrow":"How we work","process.title":"A straight line from insight to launch",
       "process1.title":"Discover","process1.desc":"Research, audits and stakeholder interviews to understand the market and the gap.",
       "process2.title":"Define","process2.desc":"Positioning, naming and messaging locked into a single brand strategy document.",
@@ -509,6 +592,11 @@
       "service4.title":"品牌传播","service4.desc":"广告创意、营销活动策划、社媒内容与公关传播，让品牌被目标人群看见、记住。",
       "service5.title":"品牌升级/重塑","service5.desc":"因转型、合并或形象老化，为成熟品牌重新梳理定位与视觉形象。",
       "service6.title":"品牌管理与维护","service6.desc":"制定使用规范、监督各渠道一致性、品牌资产评估及门店/网站体验设计。",
+      "nav.portfolio":"作品",
+      "portfolio.eyebrow":"精选作品","portfolio.title":"看看战略如何落地成设计",
+      "portfolio1.title":"视觉识别系统","portfolio1.desc":"Logo、色彩系统、字体规范与品牌手册，可跨所有触点扩展使用。",
+      "portfolio2.title":"包装设计概念","portfolio2.desc":"从结构到印刷的设计方案，让识别系统从屏幕延伸到货架。",
+      "portfolio3.title":"传播与语调","portfolio3.desc":"贯穿整个上线campaign的信息、语调与创意方向。",
       "process.eyebrow":"我们的方法","process.title":"从洞察到落地，一条直线",
       "process1.title":"洞察 Discover","process1.desc":"市场调研、品牌审计与利益相关方访谈，找准市场空白。",
       "process2.title":"定义 Define","process2.desc":"将定位、命名与信息整合进一份完整的品牌战略文件。",
@@ -547,6 +635,11 @@
       "service4.title":"التواصل والترويج","service4.desc":"أفكار إعلانية، تخطيط الحملات، محتوى التواصل الاجتماعي والعلاقات العامة لإيصال العلامة إلى جمهورها.",
       "service5.title":"إعادة صياغة العلامة","service5.desc":"إعادة تموضع وتجديد العلامات القائمة عند التحول أو الاندماج أو تقادم الهوية البصرية.",
       "service6.title":"إدارة العلامة التجارية","service6.desc":"وضع ضوابط الاستخدام، متابعة الاتساق عبر القنوات، تقييم أصول العلامة وتصميم تجربة المتاجر والمواقع.",
+      "nav.portfolio":"أعمالنا",
+      "portfolio.eyebrow":"أعمال مختارة","portfolio.title":"مثال على كيف يتحول النظام إلى تصميم",
+      "portfolio1.title":"نظام الهوية","portfolio1.desc":"شعار ولوحة ألوان وخطوط ودليل استخدام قابل للتوسع عبر كل نقطة تواصل.",
+      "portfolio2.title":"مفهوم التغليف","portfolio2.desc":"تصميم إنشائي وطباعي ينقل الهوية من الشاشة إلى الرف.",
+      "portfolio3.title":"الحملة والنبرة","portfolio3.desc":"الرسائل ونبرة الصوت والمساحة الإبداعية عبر حملة الإطلاق.",
       "process.eyebrow":"منهجية العمل","process.title":"خط مستقيم من الفهم إلى الإطلاق",
       "process1.title":"الاكتشاف","process1.desc":"أبحاث وتدقيق ومقابلات مع أصحاب المصلحة لفهم السوق والفجوة القائمة.",
       "process2.title":"التعريف","process2.desc":"تثبيت التموضع والتسمية والرسائل في وثيقة استراتيجية علامة واحدة.",
